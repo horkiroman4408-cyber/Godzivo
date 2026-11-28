@@ -8,7 +8,7 @@
 
 [![Uruchom Godzivo](https://img.shields.io/badge/Uruchom%20Godzivo-5976C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://horkiroman4408-cyber.github.io/Godzivo/)
 
-![Wersja](https://img.shields.io/badge/Wersja-1.3.4-5976C9?style=flat-square) ![Platforma](https://img.shields.io/badge/Platforma-Web%20/%20PWA-8195BB?style=flat-square) ![Języki](https://img.shields.io/badge/J%C4%99zyki-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Waluty](https://img.shields.io/badge/Waluty-13-8195BB?style=flat-square)
+![Wersja](https://img.shields.io/badge/Wersja-1.3.5-5976C9?style=flat-square) ![Platforma](https://img.shields.io/badge/Platforma-Web%20/%20PWA-8195BB?style=flat-square) ![Języki](https://img.shields.io/badge/J%C4%99zyki-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Waluty](https://img.shields.io/badge/Waluty-13-8195BB?style=flat-square)
 
 [Русский](README.md) · **Polski** · [English](README.en.md)
 
@@ -22,7 +22,7 @@ Godzivo to osobista aplikacja webowa do ewidencji zmian, planowania grafiku, obl
 
 | Moduł | Funkcje |
 | --- | --- |
-| Kalendarz | Zmiany dzienne i nocne, dni wolne, urlop, zwolnienie chorobowe, zmiany przez północ i grafik cykliczny. Wybór wielu dat, szybkie menu, dodawanie, edycja i usuwanie zmian z możliwością cofnięcia. |
+| Kalendarz | Zmiany dzienne i nocne, dni wolne, urlop, zwolnienie chorobowe, zmiany przez północ i grafik cykliczny. Wybór wielu dat, szybkie menu, dodawanie, edycja i usuwanie zmian z możliwością cofnięcia. Bilans dni i realizacja grafiku uwzględniają wszystkie zmiany wybranego miesiąca niezależnie od waluty. |
 | Wszystkie zmiany | Historia wpisów, czas pracy, status, zarobki i edycja. |
 | Zarobki | Stawka godzinowa, dodatek za dzień, zarobiona kwota, prognoza miesięczna i godziny pracy. |
 | Skarbonka | Wiele niezależnych celów, kwota początkowa, wpłaty, wypłaty, notatki i pasek postępu. |
@@ -98,6 +98,7 @@ flowchart TD
 
 | Wersja | Zmiany |
 | --- | --- |
+| **1.3.5** | Bilans miesiąca według rodzaju dni i realizacja grafiku; kompaktowa karta następnej zmiany. |
 | **1.3.4** | Stałe, delikatne cienie kart i płynne reakcje przycisków, kalendarza oraz menu w obu motywach. |
 | **1.3.3** | Subtelne kolory zmian i przełączniki; ustawienia kalendarza w sekcji Wygląd. |
 | 1.3.2 | Poprawiono kontrast obu motywów. |
@@ -119,7 +120,7 @@ flowchart TD
 
 <div align="center">
 
-**Godzivo · v1.3.4**
+**Godzivo · v1.3.5**
 
 Twórca: **Raman Horki**
 

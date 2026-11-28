@@ -97,3 +97,30 @@ html[data-theme] .intro .actions .black:hover{box-shadow:0 5px 14px #4f6ddb30,in
 html[data-theme] :is(.about-link,.about-project,.about-profile):hover{filter:none;outline:none;border-color:var(--ui-border);background-color:var(--ui-hover)}
 }
 @media(prefers-reduced-motion:reduce){html[data-theme] *,html[data-theme] *::before,html[data-theme] *::after{transition:none!important;animation:none!important}}
+
+/* Month balance and completion: quiet, theme-aware schedule analytics. */
+:root[data-theme=light]{--schedule-day:#8ea9df;--schedule-night:#b8a0d5;--schedule-off:#c4ccd9;--schedule-vacation:#8cb8ab;--schedule-sick:#d3a7a9;--schedule-unfilled:#e4e8f1;--schedule-progress:#849fda;--schedule-track:#e1e7f1}
+:root[data-theme=dark]{--schedule-day:#799bd6;--schedule-night:#b39acb;--schedule-off:#778498;--schedule-vacation:#82b6a5;--schedule-sick:#ca989d;--schedule-unfilled:#39475c;--schedule-progress:#8fa9e4;--schedule-track:#38465b}
+html[data-theme] .schedule-next .next{margin:12px 0 0;color:var(--ink);font-variant-numeric:tabular-nums}
+.schedule-metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.schedule-metrics>div{display:grid;gap:4px;min-width:0}
+.schedule-metrics strong,.schedule-progress-head>strong{font-size:28px;font-weight:600;letter-spacing:-.8px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.15}
+.schedule-metrics span,.schedule-progress-head span,.schedule-note{font-size:12px;color:var(--muted);line-height:1.45}
+.schedule-track{display:flex;height:8px;border-radius:999px;overflow:hidden;gap:3px;background:var(--schedule-track)}
+.schedule-segment{min-width:0;border-radius:3px}
+.schedule-segment.seg-day,.schedule-dot.seg-day{background:var(--schedule-day)}
+.schedule-segment.seg-night,.schedule-dot.seg-night{background:var(--schedule-night)}
+.schedule-segment.seg-off,.schedule-dot.seg-off{background:var(--schedule-off)}
+.schedule-segment.seg-vacation,.schedule-dot.seg-vacation{background:var(--schedule-vacation)}
+.schedule-segment.seg-sick,.schedule-dot.seg-sick{background:var(--schedule-sick)}
+.schedule-segment.seg-unfilled,.schedule-dot.seg-unfilled{background:var(--schedule-unfilled);border:1px solid var(--line)}
+.schedule-legend{display:grid;gap:11px;margin-top:17px}
+.schedule-row{display:grid;grid-template-columns:9px minmax(0,1fr) auto;align-items:center;gap:9px;font-size:12px;color:var(--muted)}
+.schedule-row b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.schedule-dot{width:9px;height:9px;border-radius:50%;display:block}
+.schedule-progress-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-bottom:14px}
+.schedule-progress-head span{text-align:right;display:grid;gap:3px}
+.schedule-progress-head b{font-size:13px;color:var(--ink);font-weight:600}
+.schedule-progress-track{gap:0}
+.schedule-progress-track>span{background:var(--schedule-progress);border-radius:999px}
+.schedule-note{margin:12px 0 0}
