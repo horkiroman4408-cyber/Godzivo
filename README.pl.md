@@ -8,7 +8,7 @@
 
 [![Uruchom Godzivo](https://img.shields.io/badge/Uruchom%20Godzivo-5976C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://horkiroman4408-cyber.github.io/Godzivo/)
 
-![Wersja](https://img.shields.io/badge/Wersja-1.3.3-5976C9?style=flat-square) ![Platforma](https://img.shields.io/badge/Platforma-Web%20/%20PWA-8195BB?style=flat-square) ![Języki](https://img.shields.io/badge/J%C4%99zyki-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Waluty](https://img.shields.io/badge/Waluty-13-8195BB?style=flat-square)
+![Wersja](https://img.shields.io/badge/Wersja-1.3.4-5976C9?style=flat-square) ![Platforma](https://img.shields.io/badge/Platforma-Web%20/%20PWA-8195BB?style=flat-square) ![Języki](https://img.shields.io/badge/J%C4%99zyki-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Waluty](https://img.shields.io/badge/Waluty-13-8195BB?style=flat-square)
 
 [Русский](README.md) · **Polski** · [English](README.en.md)
 
@@ -98,6 +98,7 @@ flowchart TD
 
 | Wersja | Zmiany |
 | --- | --- |
+| **1.3.4** | Stałe, delikatne cienie kart i płynne reakcje przycisków, kalendarza oraz menu w obu motywach. |
 | **1.3.3** | Subtelne kolory zmian i przełączniki; ustawienia kalendarza w sekcji Wygląd. |
 | 1.3.2 | Poprawiono kontrast obu motywów. |
 | **1.3.1** | Szklane menu kontekstowe i edytor zmian w planowaniu. |
@@ -118,7 +119,7 @@ flowchart TD
 
 <div align="center">
 
-**Godzivo · v1.3.3**
+**Godzivo · v1.3.4**
 
 Twórca: **Raman Horki**
 

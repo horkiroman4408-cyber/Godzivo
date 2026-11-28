@@ -46,8 +46,8 @@ html[data-theme=dark] .signature-header nav button[data-page]:not(.active):hover
   html[data-theme=dark] .stats .hero{border-bottom:1px solid var(--line)}
   html[data-theme=dark] .stats .card:last-child{border-left:1px solid var(--line)}
 }
-html[data-theme=dark] .card:hover{border-color:#778eb150;box-shadow:0 8px 24px #10182726}
-html[data-theme=dark] .card:hover .value{color:#e6ebfa}
+
+
 html[data-theme=dark] .day:hover:not(.today):not(.blank){background:#40506b;color:#e6ebfa}
 html[data-theme=dark] .day.today:hover{background:#4665b6;color:#fff}
 html[data-theme=dark] .goal-meta b,html[data-theme=dark] .goal-entry .positive{color:#b4c9ff}
