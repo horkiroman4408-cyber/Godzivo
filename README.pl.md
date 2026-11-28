@@ -8,7 +8,7 @@
 
 [![Uruchom Godzivo](https://img.shields.io/badge/Uruchom%20Godzivo-5976C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://horkiroman4408-cyber.github.io/Godzivo/)
 
-![Wersja](https://img.shields.io/badge/Wersja-1.3.0-5976C9?style=flat-square) ![Platforma](https://img.shields.io/badge/Platforma-Web%20/%20PWA-8195BB?style=flat-square) ![Języki](https://img.shields.io/badge/J%C4%99zyki-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Waluty](https://img.shields.io/badge/Waluty-13-8195BB?style=flat-square)
+![Wersja](https://img.shields.io/badge/Wersja-1.3.1-5976C9?style=flat-square) ![Platforma](https://img.shields.io/badge/Platforma-Web%20/%20PWA-8195BB?style=flat-square) ![Języki](https://img.shields.io/badge/J%C4%99zyki-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Waluty](https://img.shields.io/badge/Waluty-13-8195BB?style=flat-square)
 
 [Русский](README.md) · **Polski** · [English](README.en.md)
 
@@ -95,6 +95,7 @@ flowchart TD
 
 | Wersja | Zmiany |
 | --- | --- |
+| **1.3.1** | Szklane menu kontekstowe i edytor zmian w planowaniu. |
 | **1.3.0** | Zbiorcza edycja zmian i kreator grafików. |
 | **1.2.3** | Uproszczenie karty marki i wyśrodkowanie bloków informacyjnych. |
 | **1.2.2** | Nowa sekcja „O aplikacji”: karty produktu, autor i inne projekty. |
@@ -112,7 +113,7 @@ flowchart TD
 
 <div align="center">
 
-**Godzivo · v1.3.0**
+**Godzivo · v1.3.1**
 
 Twórca: **Raman Horki**
 

@@ -8,7 +8,7 @@
 
 [![Open Godzivo](https://img.shields.io/badge/Open%20Godzivo-5976C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://horkiroman4408-cyber.github.io/Godzivo/)
 
-![Version](https://img.shields.io/badge/Version-1.3.0-5976C9?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Web%20/%20PWA-8195BB?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Currencies](https://img.shields.io/badge/Currencies-13-8195BB?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.3.1-5976C9?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Web%20/%20PWA-8195BB?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Currencies](https://img.shields.io/badge/Currencies-13-8195BB?style=flat-square)
 
 [Русский](README.md) · [Polski](README.pl.md) · **English**
 
@@ -95,6 +95,7 @@ flowchart TD
 
 | Version | Changes |
 | --- | --- |
+| **1.3.1** | Anchored glass menus and shift editor in Planning. |
 | **1.3.0** | Bulk shift management and schedule builder. |
 | **1.2.3** | Simplified brand card and centered information tiles. |
 | **1.2.2** | New About section: product cards, developer and other projects. |
@@ -112,7 +113,7 @@ flowchart TD
 
 <div align="center">
 
-**Godzivo · v1.3.0**
+**Godzivo · v1.3.1**
 
 Developer: **Raman Horki**
 
