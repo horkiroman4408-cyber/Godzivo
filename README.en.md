@@ -8,7 +8,7 @@
 
 [![Open Godzivo](https://img.shields.io/badge/Open%20Godzivo-5976C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://horkiroman4408-cyber.github.io/Godzivo/)
 
-![Version](https://img.shields.io/badge/Version-1.3.1-5976C9?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Web%20/%20PWA-8195BB?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Currencies](https://img.shields.io/badge/Currencies-13-8195BB?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.3.2-5976C9?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Web%20/%20PWA-8195BB?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Currencies](https://img.shields.io/badge/Currencies-13-8195BB?style=flat-square)
 
 [Русский](README.md) · [Polski](README.pl.md) · **English**
 
@@ -22,11 +22,12 @@ Godzivo is a personal web app for tracking shifts, planning work schedules, calc
 
 | Module | Features |
 | --- | --- |
-| Calendar | Day and night shifts, days off, vacation, sick leave, overnight shifts and recurring schedules. |
+| Calendar | Day and night shifts, days off, vacation, sick leave, overnight shifts and recurring schedules. Multi-date selection, quick menu, bulk addition, editing and deletion with undo. |
 | All shifts | Entry history, working time, status, earnings and editing. |
 | Earnings | Hourly rate, daily bonus, actual earnings, monthly forecast and working hours. |
 | Savings | Multiple independent goals, starting balance, deposits, withdrawals, notes and progress bar. |
-| Settings | Three editable shift templates, shift and cycle memory, new shift status, themes, animations, startup page, week start, language and backups. |
+| Planning | Recurring schedule builder with preview and saved patterns; shift template and status editor. |
+| Settings | Themes, animations, startup page, week start, language and backups. |
 | Information | Release history, app and developer information. |
 
 ## Getting started
@@ -48,6 +49,8 @@ Savings are independent of earnings: `Balance = starting balance + deposits − 
 ## Personalization
 
 Light, dark and system themes; animation controls; remembering the tab, month, shifts and schedule parameters. The interface is available in Russian, Polish and English.
+
+Light and dark themes with distinct button, calendar and selection states.
 
 **Currencies:** PLN · BYN · EUR · USD · GBP · CHF · CZK · SEK · NOK · DKK · HUF · RON · UAH.
 
@@ -95,6 +98,7 @@ flowchart TD
 
 | Version | Changes |
 | --- | --- |
+| **1.3.2** | Improved contrast in both themes. |
 | **1.3.1** | Anchored glass menus and shift editor in Planning. |
 | **1.3.0** | Bulk shift management and schedule builder. |
 | **1.2.3** | Simplified brand card and centered information tiles. |
@@ -113,7 +117,7 @@ flowchart TD
 
 <div align="center">
 
-**Godzivo · v1.3.1**
+**Godzivo · v1.3.2**
 
 Developer: **Raman Horki**
 
@@ -122,8 +126,3 @@ Developer: **Raman Horki**
 [Русский](README.md) · [Polski](README.pl.md) · **English**
 
 </div>
-
-
-### Smart Calendar
-
-Multiple-date selection, cycle builder, saved schedules, quick menu and undo.

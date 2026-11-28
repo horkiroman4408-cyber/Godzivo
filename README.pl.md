@@ -8,7 +8,7 @@
 
 [![Uruchom Godzivo](https://img.shields.io/badge/Uruchom%20Godzivo-5976C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://horkiroman4408-cyber.github.io/Godzivo/)
 
-![Wersja](https://img.shields.io/badge/Wersja-1.3.1-5976C9?style=flat-square) ![Platforma](https://img.shields.io/badge/Platforma-Web%20/%20PWA-8195BB?style=flat-square) ![Języki](https://img.shields.io/badge/J%C4%99zyki-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Waluty](https://img.shields.io/badge/Waluty-13-8195BB?style=flat-square)
+![Wersja](https://img.shields.io/badge/Wersja-1.3.2-5976C9?style=flat-square) ![Platforma](https://img.shields.io/badge/Platforma-Web%20/%20PWA-8195BB?style=flat-square) ![Języki](https://img.shields.io/badge/J%C4%99zyki-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Waluty](https://img.shields.io/badge/Waluty-13-8195BB?style=flat-square)
 
 [Русский](README.md) · **Polski** · [English](README.en.md)
 
@@ -22,11 +22,12 @@ Godzivo to osobista aplikacja webowa do ewidencji zmian, planowania grafiku, obl
 
 | Moduł | Funkcje |
 | --- | --- |
-| Kalendarz | Zmiany dzienne i nocne, dni wolne, urlop, zwolnienie chorobowe, zmiany przez północ i grafik cykliczny. |
+| Kalendarz | Zmiany dzienne i nocne, dni wolne, urlop, zwolnienie chorobowe, zmiany przez północ i grafik cykliczny. Wybór wielu dat, szybkie menu, dodawanie, edycja i usuwanie zmian z możliwością cofnięcia. |
 | Wszystkie zmiany | Historia wpisów, czas pracy, status, zarobki i edycja. |
 | Zarobki | Stawka godzinowa, dodatek za dzień, zarobiona kwota, prognoza miesięczna i godziny pracy. |
 | Skarbonka | Wiele niezależnych celów, kwota początkowa, wpłaty, wypłaty, notatki i pasek postępu. |
-| Ustawienia | Trzy edytowalne szablony zmian, zapamiętywanie zmian i cykli, status nowej zmiany, motywy, animacje, ekran startowy, początek tygodnia, język i kopie zapasowe. |
+| Planowanie | Konstruktor grafików cyklicznych z podglądem i zapisem; edytor szablonów zmian i statusu. |
+| Ustawienia | Motywy, animacje, ekran startowy, początek tygodnia, język i kopie zapasowe. |
 | Informacje | Historia wersji, informacje o aplikacji i twórcy. |
 
 ## Pierwsze kroki
@@ -48,6 +49,8 @@ Skarbonka działa niezależnie od wynagrodzenia: `Saldo = kwota początkowa + wp
 ## Personalizacja
 
 Motyw jasny, ciemny lub systemowy; sterowanie animacjami; zapamiętywanie karty, miesiąca, zmian i parametrów grafiku. Interfejs jest dostępny po rosyjsku, polsku i angielsku.
+
+Jasny i ciemny motyw z czytelnymi stanami przycisków, kalendarza i zaznaczenia.
 
 **Waluty:** PLN · BYN · EUR · USD · GBP · CHF · CZK · SEK · NOK · DKK · HUF · RON · UAH.
 
@@ -95,6 +98,7 @@ flowchart TD
 
 | Wersja | Zmiany |
 | --- | --- |
+| **1.3.2** | Poprawiono kontrast obu motywów. |
 | **1.3.1** | Szklane menu kontekstowe i edytor zmian w planowaniu. |
 | **1.3.0** | Zbiorcza edycja zmian i kreator grafików. |
 | **1.2.3** | Uproszczenie karty marki i wyśrodkowanie bloków informacyjnych. |
@@ -113,7 +117,7 @@ flowchart TD
 
 <div align="center">
 
-**Godzivo · v1.3.1**
+**Godzivo · v1.3.2**
 
 Twórca: **Raman Horki**
 
@@ -122,8 +126,3 @@ Twórca: **Raman Horki**
 [Русский](README.md) · **Polski** · [English](README.en.md)
 
 </div>
-
-
-### Smart Calendar
-
-Wybór wielu dat, kreator cykli, zapis szablonów, szybkie menu i cofanie.

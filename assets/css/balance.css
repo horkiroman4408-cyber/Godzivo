@@ -1,0 +1,49 @@
+/* Contrast system: preserve Signature glass and layout; only interactive surfaces and text. */
+:root[data-theme=light]{--ink:#263550;--muted:#536582;--line:#a9b9d377;--ui-fill:#dce5f6;--ui-border:#a6b8d8;--ui-hover:#cbd9f1;--ui-text:#304c7a;--field:#f7f9fe;--day-fill:#e6ecf8;--day-border:#bac9e1;--day-hover:#d4e1f8;--focus:#365cbd;--selected:#c7d9ff;--selected-ink:#233e77;--selected-border:#385fbd;--today:#3659bd;--chip-day:#ceddf7;--chip-day-ink:#284a83;--chip-night:#e2d7f3;--chip-night-ink:#674280;--chip-off:#e5e9f0;--chip-off-ink:#47566e;--progress-track:#c7d3e8;--progress-fill:#4266ce;--signature-muted:#526685;--signature-active-ink:#294eaa;--signature-active:#f9fbff;--signature-nav:#cddaf099}
+:root[data-theme=dark]{--ink:#edf1fc;--muted:#bcc9e0;--line:#8196bb45;--ui-fill:#35445f;--ui-border:#607598;--ui-hover:#465b7c;--ui-text:#e1eaff;--field:#303e56;--day-fill:#303d54;--day-border:#4b607e;--day-hover:#425776;--focus:#b8ceff;--selected:#3c5792;--selected-ink:#fff;--selected-border:#a7c2ff;--today:#4163bf;--chip-day:#344f77;--chip-day-ink:#e2edff;--chip-night:#51446e;--chip-night-ink:#f0e4ff;--chip-off:#414c60;--chip-off-ink:#e0e7f5;--progress-track:#45536d;--progress-fill:#98b3ff;--signature-muted:#becce5;--signature-active:#45619b;--signature-active-ink:#fff;--signature-nav:#ffffff10}
+html[data-theme] :is(.label,.hint,.hero .hint,.intro p,label,.week span,.line,.side h2,.side #nextShift,.side #nextShift .hint,.note,.settingsHint,.settings-copy small,.settings-group h3,.settings-panel h3,footer,.value small,.goal-balance span,.goal-meta,.goal-history,.goal-entry small,.savings-note,.about-bento small,.about-credit,.about-top,.about-tagline,.smart-context-title){color:var(--muted)}
+html[data-theme] :is(.line b,.settings-item,.settings h2,.goal-head h2,.goal-balance strong,.money-balance,.about-bento .about-tile h3){color:var(--ink)}
+html[data-theme] .hero .label{color:var(--ui-text)}
+html[data-theme] :is(input:not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea){background:var(--field);border:1px solid var(--ui-border);color:var(--ink)}
+html[data-theme] :is(input,textarea)::placeholder{color:var(--muted);opacity:1}
+html[data-theme] :is(input,select,textarea):focus-visible,html[data-theme] :is(button,a,summary):focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+html[data-theme] :is(.intro .actions button:not(.black),#settingsBack,.arrows button,.settings .actions button,.template-strip button,#useCurrentRate,#historyList .line button,.goal-edit,.goal-withdraw,.smart-row button:not(.primary):not(.smart-danger),.smart-tile-actions button,.smart-saved-row button,.settings-links a,.settings-links button){background:var(--ui-fill);color:var(--ui-text);border:1px solid var(--ui-border)}
+html[data-theme] :is(.primary,.intro .actions .black){background:linear-gradient(135deg,#4266cc,#3655bd);color:white;border:1px solid #5577d4}
+html[data-theme=dark] :is(.primary,.intro .actions .black){background:linear-gradient(135deg,#5377d9,#3d5bbf);color:white;border-color:#829ef0}
+html[data-theme] .day:not(.blank):not(.today):not(.smart-selected){background:var(--day-fill);border:1px solid var(--day-border);color:var(--ink)}
+html[data-theme] .day.today:not(.smart-selected){background:var(--today);color:white;border:1px solid var(--focus);font-weight:700}
+html[data-theme] .day.smart-selected{background:var(--selected)!important;color:var(--selected-ink)!important;outline:2px solid var(--selected-border);outline-offset:-2px}
+html[data-theme] .day.today.smart-selected{box-shadow:inset 0 0 0 4px var(--today)}
+html[data-theme] .chip{background:var(--chip-day);color:var(--chip-day-ink);border:1px solid transparent}
+html[data-theme] .chip.night{background:var(--chip-night);color:var(--chip-night-ink)}
+html[data-theme] .chip.off{background:var(--chip-off);color:var(--chip-off-ink)}
+html[data-theme] .day.today:not(.smart-selected) .chip{background:#ffffff26;color:white;border-color:#ffffff80}
+html[data-theme] .smart-anchor{outline:2px solid var(--focus);outline-offset:-2px}
+html[data-theme] .settings-item{border-radius:10px;padding-left:8px;padding-right:8px;background:transparent;box-shadow:none}
+html[data-theme] .settings-item+.settings-item{border-top-color:var(--line)}
+html[data-theme] :is(.line,.goal-history,.goal-entry,.about-projects){border-color:var(--line)}
+html[data-theme] .goal-progress{background:var(--progress-track);box-shadow:none}
+html[data-theme] .goal-fill{background:var(--progress-fill);box-shadow:none}
+html[data-theme] .goal-meta b{color:var(--ui-text)}
+html[data-theme=light] .goal-entry .positive{color:#28644e}
+html[data-theme=dark] .goal-entry .positive{color:#a5dfc5}
+html[data-theme] :is(.about-tags span,.about-version,.about-profile,.about-project){background:var(--ui-fill);color:var(--ui-text)}
+html[data-theme] .about-link{border-color:var(--ui-border)}
+html[data-theme=light] :is(.smart-context,.smart-panel,.smart-undo){background:rgba(240,245,255,.88);border-color:#a6b8d8}
+html[data-theme=dark] :is(.smart-context,.smart-panel,.smart-undo){background:rgba(35,47,68,.86);border-color:#607598}
+html[data-theme] .smart-context button:not(.primary){color:var(--ink);background:transparent;border:0;box-shadow:none}
+html[data-theme] .smart-context .smart-danger,html[data-theme] :is(#delete,#goalDelete,.smart-danger){color:#ad263c!important}
+html[data-theme=dark] .smart-context .smart-danger,html[data-theme=dark] :is(#delete,#goalDelete,.smart-danger){color:#ffaaaa!important}
+html[data-theme] .smart-preview-day{background:var(--chip-day);color:var(--chip-day-ink)}
+html[data-theme] .smart-preview-day.night{background:var(--chip-night);color:var(--chip-night-ink)}
+html[data-theme] .smart-preview-day.off{background:var(--chip-off);color:var(--chip-off-ink)}
+html[data-theme] .smart-cycle-tile{background:var(--ui-fill);color:var(--ui-text);border:1px solid var(--ui-border)}
+html[data-theme] .signature-header nav button[data-page].active{background:var(--signature-active);color:var(--signature-active-ink);box-shadow:inset 0 0 0 1px var(--ui-border)}
+html[data-theme] .signature-header nav button[data-page]:not(.active){color:var(--signature-muted)}
+@media(hover:hover) and (pointer:fine){
+html[data-theme] :is(.intro .actions button:not(.black),#settingsBack,.arrows button,.settings .actions button,.template-strip button,#useCurrentRate,#historyList .line button,.goal-edit,.goal-withdraw,.smart-row button:not(.primary),.smart-tile-actions button,.smart-saved-row button,.settings-links a,.settings-links button,.settings-item,.smart-context button:not(.primary),.about-project,.about-profile):hover:not(:disabled){background:var(--ui-hover);color:var(--ui-text);box-shadow:none}
+html[data-theme] .day:not(.blank):not(.today):not(.smart-selected):hover{background:var(--day-hover);color:var(--ink);border-color:var(--focus);box-shadow:none}
+html[data-theme] .day.today:not(.smart-selected):hover{background:var(--today);color:white}
+html[data-theme] .day.smart-selected:hover{background:var(--selected)!important;color:var(--selected-ink)!important}
+html[data-theme] .signature-header nav button[data-page]:not(.active):hover{background:var(--ui-hover);color:var(--ui-text)}
+}
