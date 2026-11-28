@@ -8,7 +8,7 @@
 
 [![Uruchom Godzivo](https://img.shields.io/badge/Uruchom%20Godzivo-5976C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://horkiroman4408-cyber.github.io/Godzivo/)
 
-![Wersja](https://img.shields.io/badge/Wersja-1.1.2-5976C9?style=flat-square) ![Platforma](https://img.shields.io/badge/Platforma-Web%20/%20PWA-8195BB?style=flat-square) ![Języki](https://img.shields.io/badge/J%C4%99zyki-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Waluty](https://img.shields.io/badge/Waluty-13-8195BB?style=flat-square)
+![Wersja](https://img.shields.io/badge/Wersja-1.1.3-5976C9?style=flat-square) ![Platforma](https://img.shields.io/badge/Platforma-Web%20/%20PWA-8195BB?style=flat-square) ![Języki](https://img.shields.io/badge/J%C4%99zyki-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Waluty](https://img.shields.io/badge/Waluty-13-8195BB?style=flat-square)
 
 [Русский](README.md) · **Polski** · [English](README.en.md)
 
@@ -41,7 +41,7 @@ Godzivo to osobista aplikacja webowa do ewidencji zmian, planowania grafiku, obl
 
 `Zarobki za dzień = czas zmiany × zapisana stawka + dodatek za dzień`
 
-Zarobiona kwota obejmuje wpisy ze statusem „Przepracowano”, a prognoza wszystkie wpisy miesiąca w wybranej walucie. Stawka i waluta są zapisywane w każdej zmianie. Zmiana ustawień nie przelicza wcześniejszych wpisów. Zmiana nocna jest przypisana do daty rozpoczęcia. Automatyczny status jest ustalany na podstawie czasu zakończenia podczas tworzenia wpisu, jeśli wybrano ten tryb.
+Zarobiona kwota obejmuje wpisy ze statusem „Przepracowano”, a prognoza wszystkie wpisy miesiąca w wybranej walucie. Stawka i waluta są zapisywane w każdej zmianie. Przy zmianie stawki można wybrać okres przeliczenia. Zmiana nocna jest przypisana do daty rozpoczęcia. Automatyczny status jest ustalany na podstawie czasu zakończenia podczas tworzenia wpisu, jeśli wybrano ten tryb.
 
 Skarbonka działa niezależnie od wynagrodzenia: `Saldo = kwota początkowa + wpłaty − wypłaty`.
 
@@ -95,7 +95,8 @@ flowchart TD
 
 | Wersja | Zmiany |
 | --- | --- |
-| **1.1.2** | Identyfikacja wizualna, ikony i usunięcie powtórzeń w ustawieniach |
+| **1.1.3** | Stawkę każdej zmiany można zmienić ręcznie. Zmiana stawki ogólnej umożliwia przeliczenie wybranego okresu w jednej walucie; dodatki pozostają bez zmian. |
+| 1.1.2 | Identyfikacja wizualna, ikony i usunięcie powtórzeń w ustawieniach |
 | 1.1.1 | Język angielski, 13 walut i uproszczone ustawienia |
 | 1.1.0 | Ustawienia, szablony zmian, motywy i personalizacja |
 | 1.0.0 | Kalendarz, zarobki, skarbonka i kopie zapasowe |
@@ -106,7 +107,7 @@ flowchart TD
 
 <div align="center">
 
-**Godzivo · v1.1.2**
+**Godzivo · v1.1.3**
 
 Twórca: **Raman Horki**
 

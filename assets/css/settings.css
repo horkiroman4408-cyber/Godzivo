@@ -3,3 +3,7 @@ html[data-theme=dark]{color-scheme:dark;--ink:#e6ebfa;--muted:#aab7d0;--line:#a4
 
 /* Brand identity: retain the existing application palette. */
 header .brand{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}header .brand::before{content:none;display:none}header .brand-mark{display:inline-grid;place-items:center;width:31px;height:31px;flex:none;border-radius:10px;background:linear-gradient(140deg,#7b9cff,#7565e6);color:#fff;font-size:23px;font-weight:800;line-height:1;letter-spacing:0;box-shadow:0 4px 14px #5269ce28,inset 0 1px 1px #ffffff80} .settings-brand img,.about-brand img{border-radius:0;object-fit:contain} @media(max-width:600px){header .brand-mark{width:28px;height:28px;font-size:21px;border-radius:9px}}
+
+.earn-preview{display:grid;gap:8px;padding:14px;border-radius:14px;background:#e5edff;color:#354569;line-height:1.5}.earn-preview strong{font-size:24px}.earn-preview p{margin:0;color:#924b14;font-size:12px}.earn-preview .line{padding:0 0 8px}#useCurrentRate{justify-self:start;padding:8px 12px;font-size:12px}#rateDialog .actions{justify-content:flex-end}html[data-theme=dark] .earn-preview{background:#293852;color:#e6ebfa}html[data-theme=dark] .earn-preview p{color:#ffd397}html[data-theme=dark] #settingsBack,html[data-theme=dark] .settings-links a{background:#35415a;color:#d4e2ff}html[data-theme=dark] #historyList .line button{color:#c4d8ff}
+
+#shiftDialog,#rateDialog{max-height:92dvh;overflow-y:auto;overscroll-behavior:contain}

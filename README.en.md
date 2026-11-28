@@ -8,7 +8,7 @@
 
 [![Open Godzivo](https://img.shields.io/badge/Open%20Godzivo-5976C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://horkiroman4408-cyber.github.io/Godzivo/)
 
-![Version](https://img.shields.io/badge/Version-1.1.2-5976C9?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Web%20/%20PWA-8195BB?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Currencies](https://img.shields.io/badge/Currencies-13-8195BB?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.1.3-5976C9?style=flat-square) ![Platform](https://img.shields.io/badge/Platform-Web%20/%20PWA-8195BB?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Currencies](https://img.shields.io/badge/Currencies-13-8195BB?style=flat-square)
 
 [Русский](README.md) · [Polski](README.pl.md) · **English**
 
@@ -41,7 +41,7 @@ Godzivo is a personal web app for tracking shifts, planning work schedules, calc
 
 `Daily earnings = shift duration × saved hourly rate + daily bonus`
 
-Actual earnings include entries marked as completed; the forecast includes all entries for the month in the selected currency. The rate and currency are stored with each shift. Changing settings does not recalculate old entries. Overnight shifts belong to their start date. Automatic status is determined by the end time when creating an entry, if that mode is selected.
+Actual earnings include entries marked as completed; the forecast includes all entries for the month in the selected currency. The rate and currency are stored with each shift. When changing the default rate, you can choose which existing shifts to recalculate. Overnight shifts belong to their start date. Automatic status is determined by the end time when creating an entry, if that mode is selected.
 
 Savings are independent of earnings: `Balance = starting balance + deposits − withdrawals`.
 
@@ -95,7 +95,8 @@ flowchart TD
 
 | Version | Changes |
 | --- | --- |
-| **1.1.2** | Brand identity, icons and removal of duplicate settings elements |
+| **1.1.3** | Each shift rate can be edited manually. Changing the default rate allows recalculation for a selected period in one currency; bonuses are preserved. |
+| 1.1.2 | Brand identity, icons and removal of duplicate settings elements |
 | 1.1.1 | English, 13 currencies and simplified settings |
 | 1.1.0 | Settings, shift templates, themes and personalization |
 | 1.0.0 | Calendar, earnings, savings and backups |
@@ -106,7 +107,7 @@ flowchart TD
 
 <div align="center">
 
-**Godzivo · v1.1.2**
+**Godzivo · v1.1.3**
 
 Developer: **Raman Horki**
 
