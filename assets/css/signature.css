@@ -32,3 +32,40 @@ html{scroll-padding-top:calc(110px + env(safe-area-inset-top,0px));overflow-anch
 html[data-theme=dark] .signature-header nav button[data-page]:not(.active){background:transparent;color:var(--signature-muted)}
 html[data-theme=dark] .signature-header nav button[data-page].active{background:var(--signature-active);color:var(--signature-active-ink);box-shadow:inset 0 0 0 1px #9db8ff38}
 html[data-theme=dark] .signature-header nav button[data-page]:not(.active):hover{background:var(--signature-nav);color:var(--signature-active-ink)}
+
+/* v1.2.1: surface boundaries and responsive desktop workspace. */
+@media(min-width:701px){
+  .stats,html[data-theme=dark] .stats{background:transparent;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:0;overflow:visible}
+  html[data-theme=dark] .stats .card{background:#242e43eb}
+}
+/* Clip decorative paint, not the focus rings or shadows of unrelated cards. */
+.stats .hero{overflow:hidden;isolation:isolate;background-clip:padding-box}
+@media(max-width:700px){
+  html[data-theme=dark] .stats{border-radius:24px;overflow:hidden;border:1px solid #778eb138;background:#242e43eb}
+  html[data-theme=dark] .stats .card{background:transparent;border-radius:0}
+  html[data-theme=dark] .stats .hero{border-bottom:1px solid var(--line)}
+  html[data-theme=dark] .stats .card:last-child{border-left:1px solid var(--line)}
+}
+html[data-theme=dark] .card:hover{border-color:#778eb150;box-shadow:0 8px 24px #10182726}
+html[data-theme=dark] .card:hover .value{color:#e6ebfa}
+html[data-theme=dark] .day:hover:not(.today):not(.blank){background:#40506b;color:#e6ebfa}
+html[data-theme=dark] .day.today:hover{background:#4665b6;color:#fff}
+html[data-theme=dark] .goal-meta b,html[data-theme=dark] .goal-entry .positive{color:#b4c9ff}
+html[data-theme=dark] .savings-symbol{background:#35415a;border-color:#778eb150;color:#b8ceff}
+/* Keep the fixed glass above page content, including calendar hover effects. */
+.signature-header{z-index:40}
+@media(min-width:1000px){
+  body>main,.signature-inner{max-width:1600px;width:100%;padding-left:clamp(28px,3.4vw,60px);padding-right:clamp(28px,3.4vw,60px)}
+  body>main{padding-top:clamp(28px,2.5vw,44px)}
+  .signature-header .brand{font-size:clamp(68px,5.1vw,88px)}
+  .signature-header.is-compact .brand{font-size:32px}
+  .signature-header nav{width:min(100%,540px)}
+  .layout{grid-template-columns:minmax(0,1fr) minmax(270px,25%);gap:24px}
+  .stats{gap:20px}
+  .stats .card{padding:clamp(24px,2vw,32px)}
+  .value{font-size:clamp(36px,2.8vw,48px)}
+  .day{min-height:clamp(82px,6.1vw,108px)}
+  .chip{font-size:11px}
+  #settings{max-width:920px}
+}
+@media(min-width:1600px){body>main,.signature-inner{max-width:1760px}}
