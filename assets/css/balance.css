@@ -47,3 +47,36 @@ html[data-theme] .day.today:not(.smart-selected):hover{background:var(--today);c
 html[data-theme] .day.smart-selected:hover{background:var(--selected)!important;color:var(--selected-ink)!important}
 html[data-theme] .signature-header nav button[data-page]:not(.active):hover{background:var(--ui-hover);color:var(--ui-text)}
 }
+
+/* Soft UI: subtle interaction surfaces, colour belongs to the shift itself. */
+:root[data-theme=light]{--ui-fill:#e9eef8;--ui-border:#bac9df;--ui-hover:#dce6f580;--field:#f8faff;--day-hover:#dce5f480;--selected:#d9e5fc;--selected-border:#7896df;--selected-ink:#294371;--today:#dce6fc;--shift-day:#e0eafb;--shift-night:#ede4f5;--shift-off:#edf0f5;--soft-day-ink:#354f80;--soft-night-ink:#715385;--soft-off-ink:#59677f;--soft-switch:#c3cddd;--soft-switch-on:#6484dc;--soft-today-border:#8da6e6}
+:root[data-theme=dark]{--ui-fill:#303e55;--ui-border:#536681;--ui-hover:#8fa9d31c;--field:#303e54;--day-hover:#a3b5df12;--selected:#3b537f;--selected-border:#a3b9ed;--selected-ink:#edf3ff;--today:#354a70;--shift-day:#30435e;--shift-night:#423951;--shift-off:#2d3646;--soft-day-ink:#c4d7f4;--soft-night-ink:#e0c9f0;--soft-off-ink:#bdc9dc;--soft-switch:#4d5a70;--soft-switch-on:#6687d8;--soft-today-border:#829cd5}
+html[data-theme] .day:not(.blank):not(.today):not(.smart-selected){background:transparent;border:1px solid transparent;box-shadow:none}
+html[data-theme] .day:not(.blank):not(.today):not(.smart-selected):has(.chip){background:var(--shift-day)}
+html[data-theme] .day:not(.blank):not(.today):not(.smart-selected):has(.chip.night){background:var(--shift-night)}
+html[data-theme] .day:not(.blank):not(.today):not(.smart-selected):has(.chip.off){background:var(--shift-off)}
+html[data-theme] .day .chip,html[data-theme] .day.today:not(.smart-selected) .chip{background:transparent;border:0;color:var(--soft-day-ink);font-weight:500}
+html[data-theme] .day .chip.night,html[data-theme] .day.today:not(.smart-selected) .chip.night{color:var(--soft-night-ink)}
+html[data-theme] .day .chip.off,html[data-theme] .day.today:not(.smart-selected) .chip.off{color:var(--soft-off-ink)}
+html[data-theme] .day.today:not(.smart-selected){background:var(--today);border:1px solid var(--soft-today-border);color:var(--ink);box-shadow:none}
+html[data-theme] .day.smart-selected{outline:1.5px solid var(--selected-border);box-shadow:none}
+html[data-theme] .day.today.smart-selected{box-shadow:inset 0 0 0 2px var(--soft-today-border)}
+html[data-theme] .smart-anchor{outline:1.5px solid var(--selected-border);outline-offset:-2px}
+html[data-theme] .day.blank{background:transparent!important;border:0!important;box-shadow:none!important;pointer-events:none}
+html[data-theme] .settings-item+.settings-item{border-radius:10px;border-top-color:var(--line)}
+html[data-theme=light] .primary,html[data-theme=light] .intro .actions .black{background:linear-gradient(135deg,#6082ee,#4b6bd4);border-color:#7a96e8}
+html[data-theme=dark] .primary,html[data-theme=dark] .intro .actions .black{background:linear-gradient(135deg,#5779d9,#4664c3);border-color:#8199d7}
+.pref-section{display:grid;gap:12px;padding:14px;border:1px solid var(--line);border-radius:15px;background:transparent}
+#appearancePrefs .pref-section-title{margin:8px 0 0;font-size:11px;letter-spacing:.65px;color:var(--muted)}
+#appearancePrefs .pref-section label+label{border-top:1px solid var(--line);padding-top:10px}
+html[data-theme] .pref-check input[type=checkbox]{appearance:none;-webkit-appearance:none;position:relative;width:44px;height:25px;padding:0;border:1px solid var(--ui-border);border-radius:999px;background:var(--soft-switch);box-shadow:none;cursor:pointer;transition:background .18s ease}
+html[data-theme] .pref-check input[type=checkbox]::before{content:'';position:absolute;left:2px;top:2px;width:19px;height:19px;border-radius:50%;background:#fff;box-shadow:0 1px 4px #15213c30;transition:transform .18s ease}
+html[data-theme] .pref-check input[type=checkbox]:checked{background:var(--soft-switch-on);border-color:var(--soft-switch-on)}
+html[data-theme] .pref-check input[type=checkbox]:checked::before{transform:translateX(19px)}
+@media(hover:hover) and (pointer:fine){
+html[data-theme] .day:not(.blank):not(.today):not(.smart-selected):hover{background:var(--day-hover);border-color:transparent;box-shadow:none}
+html[data-theme] .day:not(.blank):not(.today):not(.smart-selected):has(.chip):hover{filter:brightness(.97);border-color:var(--ui-border)}
+html[data-theme=dark] .day:not(.blank):not(.today):not(.smart-selected):has(.chip):hover{filter:brightness(1.09)}
+html[data-theme] .day.today:not(.smart-selected):hover{color:var(--ink);background:var(--today)}
+html[data-theme] .settings-item:hover:not(:disabled){background:var(--ui-hover);color:var(--ink);box-shadow:none;transform:none}
+}

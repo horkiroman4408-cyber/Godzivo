@@ -8,7 +8,7 @@
 
 [![Uruchom Godzivo](https://img.shields.io/badge/Uruchom%20Godzivo-5976C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://horkiroman4408-cyber.github.io/Godzivo/)
 
-![Wersja](https://img.shields.io/badge/Wersja-1.3.2-5976C9?style=flat-square) ![Platforma](https://img.shields.io/badge/Platforma-Web%20/%20PWA-8195BB?style=flat-square) ![Języki](https://img.shields.io/badge/J%C4%99zyki-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Waluty](https://img.shields.io/badge/Waluty-13-8195BB?style=flat-square)
+![Wersja](https://img.shields.io/badge/Wersja-1.3.3-5976C9?style=flat-square) ![Platforma](https://img.shields.io/badge/Platforma-Web%20/%20PWA-8195BB?style=flat-square) ![Języki](https://img.shields.io/badge/J%C4%99zyki-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Waluty](https://img.shields.io/badge/Waluty-13-8195BB?style=flat-square)
 
 [Русский](README.md) · **Polski** · [English](README.en.md)
 
@@ -27,7 +27,7 @@ Godzivo to osobista aplikacja webowa do ewidencji zmian, planowania grafiku, obl
 | Zarobki | Stawka godzinowa, dodatek za dzień, zarobiona kwota, prognoza miesięczna i godziny pracy. |
 | Skarbonka | Wiele niezależnych celów, kwota początkowa, wpłaty, wypłaty, notatki i pasek postępu. |
 | Planowanie | Konstruktor grafików cyklicznych z podglądem i zapisem; edytor szablonów zmian i statusu. |
-| Ustawienia | Motywy, animacje, ekran startowy, początek tygodnia, język i kopie zapasowe. |
+| Ustawienia | Motywy, animacje, ekran startowy, początek tygodnia, język i kopie zapasowe. Początek tygodnia i zapamiętywanie miesiąca są w sekcji Wygląd. |
 | Informacje | Historia wersji, informacje o aplikacji i twórcy. |
 
 ## Pierwsze kroki
@@ -98,7 +98,8 @@ flowchart TD
 
 | Wersja | Zmiany |
 | --- | --- |
-| **1.3.2** | Poprawiono kontrast obu motywów. |
+| **1.3.3** | Subtelne kolory zmian i przełączniki; ustawienia kalendarza w sekcji Wygląd. |
+| 1.3.2 | Poprawiono kontrast obu motywów. |
 | **1.3.1** | Szklane menu kontekstowe i edytor zmian w planowaniu. |
 | **1.3.0** | Zbiorcza edycja zmian i kreator grafików. |
 | **1.2.3** | Uproszczenie karty marki i wyśrodkowanie bloków informacyjnych. |
@@ -117,7 +118,7 @@ flowchart TD
 
 <div align="center">
 
-**Godzivo · v1.3.2**
+**Godzivo · v1.3.3**
 
 Twórca: **Raman Horki**
 
