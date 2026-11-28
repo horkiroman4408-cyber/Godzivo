@@ -8,7 +8,7 @@
 
 [![Открыть Godzivo](https://img.shields.io/badge/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20Godzivo-5976C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://horkiroman4408-cyber.github.io/Godzivo/)
 
-![Версия](https://img.shields.io/badge/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-1.2.2-5976C9?style=flat-square) ![Платформа](https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0-Web%20/%20PWA-8195BB?style=flat-square) ![Языки](https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA%D0%B8-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Валюты](https://img.shields.io/badge/%D0%92%D0%B0%D0%BB%D1%8E%D1%82%D1%8B-13-8195BB?style=flat-square)
+![Версия](https://img.shields.io/badge/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F-1.2.3-5976C9?style=flat-square) ![Платформа](https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0-Web%20/%20PWA-8195BB?style=flat-square) ![Языки](https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA%D0%B8-RU%20/%20PL%20/%20EN-8195BB?style=flat-square) ![Валюты](https://img.shields.io/badge/%D0%92%D0%B0%D0%BB%D1%8E%D1%82%D1%8B-13-8195BB?style=flat-square)
 
 **Русский** · [Polski](README.pl.md) · [English](README.en.md)
 
@@ -95,6 +95,7 @@ flowchart TD
 
 | Версия | Изменения |
 | --- | --- |
+| **1.2.3** | Упрощение фирменной карточки и центрирование информационных блоков. |
 | **1.2.2** | Новый раздел «О приложении»: карточки продукта, автор и другие проекты. |
 | **1.2.1** | Исправлены фоновые углы карточек и контраст тёмной темы; расширена рабочая область на компьютере. |
 | **1.2.0** | Godzivo Signature: новый логотип, закреплённая стеклянная шапка и компактная навигация при прокрутке. |
@@ -110,7 +111,7 @@ flowchart TD
 
 <div align="center">
 
-**Godzivo · v1.2.2**
+**Godzivo · v1.2.3**
 
 Разработчик: **Raman Horki**
 
